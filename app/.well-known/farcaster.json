@@ -1,0 +1,39 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Happy Mario",
+    "iconUrl": "https://happy-mario.vercel.app/icon.png",
+    "splashImageUrl": "https://happy-mario.vercel.app/splash.png",
+    "splashBackgroundColor": "#E60012",
+    "homeUrl": "https://happy-mario.vercel.app",
+    "webhookUrl": "https://happy-mario.vercel.app/api/webhook"
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "Happy Mario",
+    "subtitle": "Super Platformer Adventure",
+    "description": "Classic Super Mario-style platformer with blockchain leaderboard on Base Mainnet. Jump, collect coins, defeat enemies!",
+    "screenshotUrls": [
+      "https://happy-mario.vercel.app/screenshot-portrait.png",
+      "https://happy-mario.vercel.app/screenshot-landscape.png",
+      "https://happy-mario.vercel.app/screenshot-gameplay.png"
+    ],
+    "iconUrl": "https://happy-mario.vercel.app/icon.png",
+    "splashImageUrl": "https://happy-mario.vercel.app/splash.png",
+    "splashBackgroundColor": "#E60012",
+    "homeUrl": "https://happy-mario.vercel.app",
+    "webhookUrl": "https://happy-mario.vercel.app/api/webhook",
+    "primaryCategory": "games",
+    "tags": ["platformer", "mario", "retro", "arcade", "blockchain", "base"],
+    "heroImageUrl": "https://happy-mario.vercel.app/hero-image.png",
+    "tagline": "Jump, collect, conquer! 🍄",
+    "ogTitle": "Happy Mario - Super Platformer on Base",
+    "ogDescription": "Classic platformer with blockchain scores",
+    "ogImageUrl": "https://happy-mario.vercel.app/og-image.png"
+  }
+}
